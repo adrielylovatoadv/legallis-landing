@@ -11,7 +11,7 @@ export default function Footer() {
         <div className="flex gap-6 text-sm text-gray-600">
           <a href="/privacidade" className="hover:text-gray-400 transition-colors">Privacidade</a>
           <a href="/termos" className="hover:text-gray-400 transition-colors">Termos</a>
-          <a href="/contato" className="hover:text-gray-400 transition-colors">Contato</a>
+          <a href="mailto:suporte@legarium.app.br" className="hover:text-gray-400 transition-colors">Contato</a>
         </div>
       </div>
     </footer>
