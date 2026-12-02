@@ -35,7 +35,7 @@ export default function TermosPage() {
 
           <section>
             <h2 className="font-semibold text-base mb-2" style={{ color: "var(--text, #f0f0f0)" }}>5. Período de Teste</h2>
-            <p>O plano Básico oferece 7 dias de teste gratuito. Nenhum dado de cartão é solicitado durante o período de teste. Ao término, o acesso é suspenso até a contratação de um plano.</p>
+            <p>O teste gratuito de 7 dias dá acesso a todos os módulos do plano Profissional. Nenhum dado de cartão é solicitado durante o período de teste. Ao término, o acesso é suspenso até a contratação de um plano.</p>
           </section>
 
           <section>
