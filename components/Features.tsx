@@ -7,7 +7,7 @@ const features = [
   {
     icon: "🔐",
     title: "Dados seguros",
-    desc: "Cada escritório tem seus dados isolados. Acesso por senha com controle de permissões.",
+    desc: "Cada escritório tem seus dados isolados, acesso por senha com permissões e cópia diária no seu próprio Google Drive.",
   },
   {
     icon: "📊",

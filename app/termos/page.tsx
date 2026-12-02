@@ -43,6 +43,7 @@ export default function TermosPage() {
             <p>Seus dados são armazenados com segurança e não são compartilhados com terceiros, exceto conforme necessário para a prestação do serviço. Consulte nossa{" "}
               <Link href="/privacidade" style={{ color: "var(--gold, #C9A84C)" }}>Política de Privacidade</Link>.
             </p>
+            <p className="mt-3">Backup: cada escritório que conectar o próprio Google Drive recebe, todos os dias, uma cópia dos seus dados, guardada no Drive do titular da conta. Além disso, a Legarium mantém uma cópia de recuperação criptografada de todo o sistema, por 14 dias, de uso exclusivo da Legarium e somente para restaurar o serviço em caso de falha. Escritórios que não conectarem o Google Drive contam apenas com essa cópia de recuperação. A Legarium não garante a recuperação de todos os dados em qualquer situação e recomenda que o escritório mantenha cópias próprias.</p>
           </section>
 
           <section>
