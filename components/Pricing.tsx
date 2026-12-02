@@ -5,8 +5,8 @@ const plans = [
     name: "Básico",
     price: "97",
     period: "/mês · cobrado mensalmente",
-    trial: "",
-    hasTrial: false,
+    trial: "7 dias grátis · sem cartão de crédito",
+    hasTrial: true,
     features: [
       "1 admin + até 2 usuários",
       "Até 100 processos cadastrados",
@@ -15,7 +15,7 @@ const plans = [
       "Export em PDF",
     ],
     disabled: ["Financeiro, Publicações e Kanban", "Export Word e Excel"],
-    cta: "Em breve",
+    cta: "Testar grátis por 7 dias",
     ctaStyle: "outline",
     highlight: false,
   },
@@ -34,7 +34,7 @@ const plans = [
       "Suporte por e-mail",
     ],
     disabled: [],
-    cta: "Em breve",
+    cta: "Assinar agora",
     ctaStyle: "gold",
     highlight: true,
   },
@@ -53,7 +53,7 @@ const plans = [
       "Onboarding incluso",
     ],
     disabled: [],
-    cta: "Em breve",
+    cta: "Assinar agora",
     ctaStyle: "outline",
     highlight: false,
   },
@@ -115,9 +115,16 @@ export default function Pricing() {
                 ))}
               </ul>
 
-              <span className="w-full text-center py-3 rounded-lg font-semibold text-sm border border-white/15 text-gray-500 cursor-default">
+              <a
+                href={p.hasTrial ? "https://app.legarium.app.br/cadastro/gratis" : "https://app.legarium.app.br/cadastro"}
+                className={`w-full text-center py-3 rounded-lg font-semibold text-sm transition-colors ${
+                  p.ctaStyle === "gold"
+                    ? "bg-gold hover:bg-gold-dark text-black"
+                    : "border border-white/15 hover:border-white/30 text-gold"
+                }`}
+              >
                 {p.cta}
-              </span>
+              </a>
             </div>
           ))}
         </div>
