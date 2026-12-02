@@ -20,6 +20,10 @@ export default function Hero() {
           Automatize o que é repetitivo e foque no que importa: seus clientes.
         </p>
 
+        <p className="text-gold/90 text-sm md:text-base max-w-2xl mx-auto mb-10 -mt-6 border border-gold/20 bg-gold/5 rounded-lg px-4 py-3">
+          Feito exclusivamente para a <strong>área cível</strong>. Os cálculos, prazos e fluxos seguem a rotina cível e não atendem as áreas trabalhista, penal ou tributária.
+        </p>
+
         <div className="flex flex-col sm:flex-row gap-4 justify-center">
           <a
             href="https://app.legarium.app.br/cadastro/gratis"

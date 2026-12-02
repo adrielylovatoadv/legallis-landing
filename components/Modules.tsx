@@ -14,7 +14,7 @@ const modules = [
   {
     icon: "🧮",
     title: "Calculadora Jurídica",
-    desc: "Calcule correção monetária, juros e valores de acordos com as tabelas oficiais dos tribunais.",
+    desc: "Calcule correção monetária, juros e valores de acordos cíveis com as tabelas oficiais dos tribunais. Não se aplica às áreas trabalhista, penal ou tributária.",
     items: ["Índice TJMG (Tribunal de Justiça de MG)", "Índice TJSP (Tribunal de Justiça de SP)", "Juros simples e compostos", "Exportação dos cálculos"],
   },
   {
