@@ -20,42 +20,23 @@ const plans = [
     highlight: false,
   },
   {
-    name: "Pro",
+    name: "Profissional",
     price: "197",
     period: "/mês · cobrado mensalmente",
-    trial: "Sem período de teste · cobrança imediata",
-    hasTrial: false,
+    trial: "7 dias grátis · sem cartão de crédito",
+    hasTrial: true,
     features: [
       "3 admins + até 10 usuários",
       "Até 400 processos cadastrados",
-      "Todos os módulos (Financeiro, Publicações, Kanban)",
+      "Todos os módulos: Financeiro, Publicações, Kanban, Indicadores e Auditoria",
       "Calculadora Jurídica e de Prazos",
       "Export PDF e Excel",
       "Suporte por e-mail",
     ],
     disabled: [],
-    cta: "Assinar agora",
+    cta: "Testar grátis por 7 dias",
     ctaStyle: "gold",
     highlight: true,
-  },
-  {
-    name: "Profissional",
-    price: "347",
-    period: "/mês · cobrado mensalmente",
-    trial: "7 dias grátis · sem cartão de crédito",
-    hasTrial: true,
-    features: [
-      "6 admins + até 20 usuários",
-      "Até 3.000 processos cadastrados",
-      "Todos os módulos + Indicadores e Auditoria",
-      "Export PDF e Excel",
-      "Suporte prioritário",
-      "Onboarding incluso",
-    ],
-    disabled: [],
-    cta: "Testar grátis por 7 dias",
-    ctaStyle: "outline",
-    highlight: false,
   },
 ];
 
@@ -70,7 +51,7 @@ export default function Pricing() {
           </h2>
         </div>
 
-        <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-6 max-w-4xl mx-auto">
           {plans.map((p) => (
             <div
               key={p.name}
