@@ -40,7 +40,7 @@ export default function PrivacidadePage() {
 
           <section>
             <h2 className="font-semibold text-base mb-2" style={{ color: "var(--text, #f0f0f0)" }}>6. Seus Direitos (LGPD)</h2>
-            <p>Conforme a Lei Geral de Proteção de Dados (Lei 13.709/2018), você tem direito a: acessar seus dados, corrigir informações incorretas, solicitar a exclusão da conta e dos dados. Envie solicitações para <a href="mailto:privacidade@legarium.app.br" style={{ color: "var(--gold, #C9A84C)" }}>privacidade@legarium.app.br</a>.</p>
+            <p>Conforme a Lei Geral de Proteção de Dados (Lei 13.709/2018), você tem direito a: acessar seus dados, corrigir informações incorretas, solicitar a exclusão da conta e dos dados. Envie solicitações para <a href="mailto:privacidadelegarium@outlook.com.br" style={{ color: "var(--gold, #C9A84C)" }}>privacidadelegarium@outlook.com.br</a>.</p>
           </section>
 
           <section>
@@ -50,7 +50,7 @@ export default function PrivacidadePage() {
 
           <section>
             <h2 className="font-semibold text-base mb-2" style={{ color: "var(--text, #f0f0f0)" }}>8. Contato</h2>
-            <p>Para questões de privacidade: <a href="mailto:privacidade@legarium.app.br" style={{ color: "var(--gold, #C9A84C)" }}>privacidade@legarium.app.br</a></p>
+            <p>Para questões de privacidade: <a href="mailto:privacidadelegarium@outlook.com.br" style={{ color: "var(--gold, #C9A84C)" }}>privacidadelegarium@outlook.com.br</a></p>
           </section>
         </div>
       </div>
