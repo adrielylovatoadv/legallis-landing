@@ -58,7 +58,7 @@ export default function TermosPage() {
 
           <section>
             <h2 className="font-semibold text-base mb-2" style={{ color: "var(--text, #f0f0f0)" }}>9. Contato</h2>
-            <p>Dúvidas sobre estes termos: <a href="mailto:suporte@legarium.app.br" style={{ color: "var(--gold, #C9A84C)" }}>suporte@legarium.app.br</a></p>
+            <p>Dúvidas sobre estes termos: <a href="mailto:privacidadelegarium@outlook.com.br" style={{ color: "var(--gold, #C9A84C)" }}>privacidadelegarium@outlook.com.br</a></p>
           </section>
         </div>
       </div>
